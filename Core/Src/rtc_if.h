@@ -1,4 +1,4 @@
-#ifndef __RTC_IF_H
+﻿#ifndef __RTC_IF_H
 #define __RTC_IF_H
 
 #include "global.h"

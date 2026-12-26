@@ -1,4 +1,4 @@
-#include "task_sensor.h"
+﻿#include "task_sensor.h"
 #include "dht11.h"
 
 void SensorTask(void *arg)

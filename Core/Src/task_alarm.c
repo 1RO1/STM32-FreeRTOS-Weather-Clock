@@ -1,4 +1,4 @@
-#include "task_alarm.h"
+﻿#include "task_alarm.h"
 #include "rtc_if.h"
 
 void AlarmTask(void *arg)
